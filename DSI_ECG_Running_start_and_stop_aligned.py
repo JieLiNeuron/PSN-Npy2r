@@ -71,8 +71,8 @@ PAGE_SECONDS = 30
 #   "34 min 12 s"
 #   "34.2"       means 34.2 min
 # Set either one to None if you do not want to mark a running period.
-RUNNING_START_TIME = "17:05"
-RUNNING_DURATION = "20:42"
+RUNNING_START_TIME = "00:00"
+RUNNING_DURATION = "00:00"
 
 # Color used for running period in PDF plots.
 RUNNING_COLOR = "purple"
